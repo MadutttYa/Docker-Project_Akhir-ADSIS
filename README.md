@@ -251,24 +251,6 @@ sudo systemctl enable docker
 sudo systemctl start docker
 ```
 
----
-
-## Checklist Serah Terima ke Tim
-
-Pastikan semua item ini terpenuhi sebelum memberi tahu tim Ansible dan Load Balancer bahwa backend sudah siap:
-
-| Item | Status |
-|---|---|
-| Docker terinstall di worker1 | ☐ |
-| Docker terinstall di worker2 | ☐ |
-| Docker terinstall di worker3 | ☐ |
-| Container Nginx berjalan di port 80, worker1 | ☐ |
-| Container Nginx berjalan di port 80, worker2 | ☐ |
-| Container Nginx berjalan di port 80, worker3 | ☐ |
-| Custom halaman per worker aktif | ☐ |
-| `--restart always` sudah dipasang | ☐ |
-| `curl` dari master ke semua worker berhasil | ☐ |
-| `verify.sh` semua output ✅ | ☐ |
+Bisa tanya generative AI soal errornya jika ini belum membantu, atau chat di grup. Terima kasih banyak.
 
 ---
-
